@@ -44,4 +44,3 @@ def test_wait_for_performance_glitch_user(page: Page):
 def test_invalid_login(page: Page, user_name):
     login(page, user_name, password="wrong_password")
     expect(page.locator("div.error-message-container.error")).to_have_text("Epic sadface: Username and password do not match any user in this service")
-
